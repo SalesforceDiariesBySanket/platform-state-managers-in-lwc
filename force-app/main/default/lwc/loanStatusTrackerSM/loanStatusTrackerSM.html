@@ -1,0 +1,66 @@
+<template>
+    <lightning-card title="Loan Application Status" icon-name={statusIcon}>
+        <div class="slds-p-around_medium">
+            <template lwc:if={hasActiveApplication}>
+                <div class="status-header">
+                    <lightning-icon
+                        icon-name={statusIcon}
+                        size="small"
+                        variant={statusVariant}>
+                    </lightning-icon>
+                    <span class="status-text">{statusMessage}</span>
+                </div>
+
+                <div class="progress-steps">
+                    <template for:each={progressSteps} for:item="step">
+                        <div key={step.label} class="step-item">
+                            <template lwc:if={step.showConnector}>
+                                <div class="step-connector"></div>
+                            </template>
+                            <div class={step.circleClass}>
+                                <template lwc:if={step.completed}>
+                                    <lightning-icon icon-name="utility:check" size="xx-small"></lightning-icon>
+                                </template>
+                                <template lwc:else>
+                                    <span class="step-number">{step.number}</span>
+                                </template>
+                            </div>
+                            <div class="step-label">{step.label}</div>
+                        </div>
+                    </template>
+                </div>
+
+                <div class="application-details">
+                    <div class="detail-row">
+                        <span class="label">Application ID:</span>
+                        <span class="value">{applicationId}</span>
+                    </div>
+                    <div class="detail-row">
+                        <span class="label">Last Modified:</span>
+                        <span class="value">{lastModified}</span>
+                    </div>
+                </div>
+            </template>
+
+            <template lwc:else>
+                <div class="no-application">
+                    <lightning-icon
+                        icon-name="standard:empty"
+                        size="large"
+                        class="slds-m-bottom_small">
+                    </lightning-icon>
+                    <p>No active loan application found.</p>
+                    <p class="slds-text-body_small">
+                        Start a new application to see status updates here.
+                    </p>
+                </div>
+            </template>
+
+            <div class="info-note">
+                <lightning-icon icon-name="utility:info" size="xx-small"></lightning-icon>
+                <span>This status tracker automatically updates from anywhere in your application,
+                demonstrating cross-page state communication.</span>
+            </div>
+        </div>
+    </lightning-card>
+</template>

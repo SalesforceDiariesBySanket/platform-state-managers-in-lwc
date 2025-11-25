@@ -1,0 +1,52 @@
+<template>
+    <lightning-card title="Application Summary" icon-name="standard:record">
+        <div class="slds-p-around_medium">
+            <div class="slds-grid slds-gutters">
+                <div class="slds-col slds-size_1-of-2">
+                    <div class="summary-item">
+                        <span class="label">Application ID:</span>
+                        <span class="value">{applicationId}</span>
+                    </div>
+                    <div class="summary-item">
+                        <span class="label">Applicant:</span>
+                        <span class="value">{applicantName}</span>
+                    </div>
+                    <div class="summary-item">
+                        <span class="label">Loan Amount:</span>
+                        <span class="value">{loanAmount}</span>
+                    </div>
+                </div>
+                <div class="slds-col slds-size_1-of-2">
+                    <div class="summary-item">
+                        <span class="label">Monthly Payment:</span>
+                        <span class="value">{monthlyPayment}</span>
+                    </div>
+                    <div class="summary-item">
+                        <span class="label">Status:</span>
+                        <lightning-badge
+                            label={applicationStatus}
+                            variant={statusVariant}>
+                        </lightning-badge>
+                    </div>
+                    <div class="summary-item">
+                        <span class="label">Completion:</span>
+                        <span class="value">{completionPercentage}%</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slds-m-top_medium">
+                <lightning-progress-bar
+                    value={completionPercentage}
+                    size="small">
+                </lightning-progress-bar>
+            </div>
+
+            <div class="slds-m-top_small slds-text-body_small slds-text-color_weak">
+                This summary updates automatically as you fill out the application form,
+                even when this component is placed on a different page or in a different
+                part of the component hierarchy.
+            </div>
+        </div>
+    </lightning-card>
+</template>

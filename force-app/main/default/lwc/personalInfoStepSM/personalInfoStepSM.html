@@ -1,0 +1,93 @@
+<template>
+    <lightning-card title="Personal Information" icon-name="standard:contact">
+        <div class="slds-p-around_medium">
+            <div class="slds-grid slds-gutters">
+                <div class="slds-col slds-size_1-of-2">
+                    <lightning-input
+                        label="First Name"
+                        value={firstName}
+                        disabled>
+                    </lightning-input>
+                </div>
+                <div class="slds-col slds-size_1-of-2">
+                    <lightning-input
+                        label="Last Name"
+                        value={lastName}
+                        disabled>
+                    </lightning-input>
+                </div>
+            </div>
+
+            <div class="slds-grid slds-gutters slds-m-top_small">
+                <div class="slds-col slds-size_1-of-2">
+                    <lightning-input
+                        label="Email"
+                        type="email"
+                        value={email}
+                        disabled>
+                    </lightning-input>
+                </div>
+                <div class="slds-col slds-size_1-of-2">
+                    <lightning-input
+                        label="Phone"
+                        type="tel"
+                        value={phone}
+                        disabled>
+                    </lightning-input>
+                </div>
+            </div>
+
+            <div class="slds-grid slds-gutters slds-m-top_small">
+                <div class="slds-col slds-size_1-of-2">
+                    <lightning-input
+                        label="Social Security Number"
+                        value={ssn}
+                        disabled>
+                    </lightning-input>
+                </div>
+                <div class="slds-col slds-size_1-of-2">
+                    <lightning-input
+                        label="Date of Birth"
+                        type="date"
+                        value={dateOfBirth}
+                        disabled>
+                    </lightning-input>
+                </div>
+            </div>
+
+            <div class="slds-m-top_medium">
+                <h3 class="slds-text-heading_small">Address</h3>
+                <lightning-input
+                    label="Street Address"
+                    value={street}
+                    class="slds-m-top_small"
+                    disabled>
+                </lightning-input>
+
+                <div class="slds-grid slds-gutters slds-m-top_small">
+                    <div class="slds-col slds-size_1-of-3">
+                        <lightning-input
+                            label="City"
+                            value={city}
+                            disabled>
+                        </lightning-input>
+                    </div>
+                    <div class="slds-col slds-size_1-of-3">
+                        <lightning-input
+                            label="State"
+                            value={state}
+                            disabled>
+                        </lightning-input>
+                    </div>
+                    <div class="slds-col slds-size_1-of-3">
+                        <lightning-input
+                            label="ZIP Code"
+                            value={zipCode}
+                            disabled>
+                        </lightning-input>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </lightning-card>
+</template>

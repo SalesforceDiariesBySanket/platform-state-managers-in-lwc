@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningMessageChannel xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Message channel for loan application state updates across components</description>
+    <isExposed>true</isExposed>
+    <lightningMessageFields>
+        <description>Type of update: data, step, or submit</description>
+        <fieldName>updateType</fieldName>
+    </lightningMessageFields>
+    <lightningMessageFields>
+        <description>Updated application data</description>
+        <fieldName>applicationData</fieldName>
+    </lightningMessageFields>
+    <lightningMessageFields>
+        <description>Current step number</description>
+        <fieldName>currentStep</fieldName>
+    </lightningMessageFields>
+    <masterLabel>Loan Application Channel</masterLabel>
+</LightningMessageChannel>

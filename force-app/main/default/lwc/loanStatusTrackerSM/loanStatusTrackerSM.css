@@ -1,0 +1,146 @@
+.status-header {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 1rem;
+    background-color: #f3f3f3;
+    border-radius: 0.25rem;
+    margin-bottom: 1.5rem;
+}
+
+.status-text {
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.progress-steps {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin: 2rem 0;
+    padding: 0 1rem;
+    position: relative;
+}
+
+.step-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+    position: relative;
+}
+
+.step-connector {
+    position: absolute;
+    top: 1.25rem;
+    right: 50%;
+    width: 100%;
+    height: 2px;
+    background-color: #dddbda;
+    z-index: 0;
+}
+
+.step-circle {
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #ffffff;
+    border: 2px solid #dddbda;
+    margin-bottom: 0.5rem;
+    position: relative;
+    z-index: 1;
+}
+
+.step-circle.completed {
+    background-color: #2e844a;
+    border-color: #2e844a;
+}
+
+.step-circle.completed lightning-icon {
+    --slds-c-icon-color-foreground-default: white;
+}
+
+.step-circle.current {
+    border-color: #0176d3;
+    border-width: 3px;
+}
+
+.step-number {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #706e6b;
+}
+
+.step-circle.current .step-number {
+    color: #0176d3;
+}
+
+.step-label {
+    font-size: 0.75rem;
+    text-align: center;
+    color: #3e3e3c;
+    max-width: 100px;
+    line-height: 1.2;
+}
+
+.application-details {
+    margin-top: 1.5rem;
+    padding: 1rem;
+    background-color: #f9f9f9;
+    border-radius: 0.25rem;
+}
+
+.detail-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.detail-row:last-child {
+    border-bottom: none;
+}
+
+.detail-row .label {
+    font-weight: 600;
+    color: #3e3e3c;
+}
+
+.detail-row .value {
+    color: #706e6b;
+    text-align: right;
+}
+
+.no-application {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 3rem 1rem;
+    text-align: center;
+}
+
+.no-application p {
+    margin: 0.5rem 0;
+    color: #706e6b;
+}
+
+.info-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.5rem;
+    margin-top: 1.5rem;
+    padding: 1rem;
+    background-color: #e8f4f8;
+    border-radius: 0.25rem;
+    font-size: 0.875rem;
+    color: #014486;
+}
+
+.info-note lightning-icon {
+    flex-shrink: 0;
+    margin-top: 0.125rem;
+}

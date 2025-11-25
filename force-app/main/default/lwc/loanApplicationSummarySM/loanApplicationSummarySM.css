@@ -1,0 +1,17 @@
+.summary-item {
+    margin-bottom: 1rem;
+}
+
+.summary-item .label {
+    display: block;
+    font-weight: bold;
+    color: #666;
+    font-size: 0.875rem;
+}
+
+.summary-item .value {
+    display: block;
+    font-size: 1rem;
+    color: #333;
+    margin-top: 0.25rem;
+}
